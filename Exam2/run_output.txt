@@ -1,0 +1,5 @@
+Vehicle 0 Speed:120 Temp:130 Fuel:10
+Alert
+Warning
+Vehicle 1 Speed:80 Temp:90 Fuel:40
+Vehicle 2 Speed:0 Temp:85 Fuel:50

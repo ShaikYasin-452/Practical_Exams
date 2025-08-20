@@ -1,0 +1,4 @@
+id,speed_kph,engine_temp_c,fuel_percent 
+0,120,130,10 
+1,80,90,40 
+2,0,85,50
